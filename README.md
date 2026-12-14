@@ -6,7 +6,7 @@ Personal website for Hadley Rentz, a bilingual, board-certified music therapist 
 
 | Page  | File               | Notes                                                                 |
 | ----- | ------------------ | --------------------------------------------------------------------- |
-| Home  | `index.html`       | Hero, La Opinión feature, Services (`#services`), repertoire, how it works, Contact (`#contact`) |
+| Home  | `index.html`       | Hero, La Opinión feature (photo: Alejandro López / La Opinión), Services (`#services`), Contact (`#contact`) |
 | About | `about/index.html` | Story, values, testimonials, contact form                             |
 
 `services-content/` and `contact/` redirect to `#services` and `#contact` on the home page, so old links keep working.

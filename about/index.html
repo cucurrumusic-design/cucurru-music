@@ -48,10 +48,6 @@
         <h1 id="about-title">Hi, I’m Hadley.</h1>
         <p class="lead">Board-certified music therapist (MT-BC), musician, and lifelong student of the songs people love.</p>
         <p class="intro">I’m based in San Diego, and I work in English and Spanish. Whether it’s a music therapy session at a loved one’s bedside or a live set at your celebration, my goal is the same: to meet people where they are, and bring music that truly fits them.</p>
-        <ul class="creds">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>5+ years board-certified</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h10a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H8l-3 3v-3H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M15 9h5a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-1v3l-3-3h-4a2 2 0 0 1-2-2v-1"/></svg>English &amp; Español</li>
-        </ul>
       </div>
       <figure class="arch" style="margin:0">
         <img src="../assets/img/hadley.webp" alt="Hadley with her guitar" fetchpriority="high">
@@ -148,47 +144,26 @@
   </section>
 
   <!-- Contact -->
-  <section class="section" id="contact" aria-labelledby="contact-title">
+  <section class="contact-section" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact">
-      <div>
-        <span class="eyebrow">Contact</span>
-        <h2 id="contact-title">Let’s work together</h2>
-        <p>Interested in working together? Tell me a little about who the music is for, and I’ll be in touch shortly. I can’t wait to hear from you!</p>
-        <ul class="contact-direct">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><div><span class="label">Email</span><a href="mailto:cucurrumusic@gmail.com">cucurrumusic@gmail.com</a></div></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><span class="label">Phone</span><a href="tel:+16197963386">(619) 796-3386</a></div></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><span class="label">Based in</span>San Diego, California</div></li>
-        </ul>
-        <span class="hola" lang="es">¡Se habla español!</span>
+      <div class="contact-intro">
+        <h2 id="contact-title">Contact me</h2>
+        <p>Interested in working together? Fill out some info and I’ll be in touch shortly. I can’t wait to hear from you!</p>
       </div>
-      <div class="form-card">
+      <div>
         <form class="contact-form" novalidate>
-          <div class="field-row">
-            <div class="field"><label for="first_name">First name <span class="req">(required)</span></label><input id="first_name" name="first_name" autocomplete="given-name" required><p class="error">Please add your first name.</p></div>
-            <div class="field"><label for="last_name">Last name <span class="req">(required)</span></label><input id="last_name" name="last_name" autocomplete="family-name" required><p class="error">Please add your last name.</p></div>
-          </div>
-          <div class="field-row">
-            <div class="field"><label for="email">Email <span class="req">(required)</span></label><input id="email" name="email" type="email" autocomplete="email" required><p class="error">Please add a valid email address.</p></div>
-            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
-          </div>
-          <div class="field">
-            <label for="interest">I’m interested in</label>
-            <select id="interest" name="interest">
-              <option value="">Choose one…</option>
-              <option>Music therapy</option>
-              <option>Live music</option>
-              <option>A special event</option>
-              <option>Not sure yet</option>
-            </select>
-          </div>
-          <div class="field"><label for="message">Message <span class="req">(required)</span></label><textarea id="message" name="message" required placeholder="Who is the music for? Any favorite songs, dates or details?"></textarea><p class="error">Please add a short message.</p></div>
-          <button class="btn" type="submit">Send message <span class="arrow" aria-hidden="true">→</span></button>
-          <p class="form-note">Prefer email? Write to <a href="mailto:cucurrumusic@gmail.com">cucurrumusic@gmail.com</a>.</p>
+          <fieldset class="field">
+            <legend>Name</legend>
+            <div class="name-row">
+              <div class="field"><label class="caption" for="first_name">First Name <span class="req">(required)</span></label><input id="first_name" name="first_name" autocomplete="given-name" required><p class="error">Please add your first name.</p></div>
+              <div class="field"><label class="caption" for="last_name">Last Name <span class="req">(required)</span></label><input id="last_name" name="last_name" autocomplete="family-name" required><p class="error">Please add your last name.</p></div>
+            </div>
+          </fieldset>
+          <div class="field"><label for="email">Email <span class="req">(required)</span></label><input id="email" name="email" type="email" autocomplete="email" required><p class="error">Please add a valid email address.</p></div>
+          <div class="field"><label for="message">Message <span class="req">(required)</span></label><textarea id="message" name="message" required></textarea><p class="error">Please add a short message.</p></div>
+          <button class="submit" type="submit">Submit</button>
         </form>
-        <div class="form-success" hidden tabindex="-1">
-          <h3>Thank you!</h3>
-          <p>Your email app should open with your message ready to send. I’ll be in touch shortly.</p>
-        </div>
+        <div class="form-success" hidden tabindex="-1"><p>Thank you! Your email app should open with your message ready to send.</p></div>
       </div>
     </div>
   </section>
