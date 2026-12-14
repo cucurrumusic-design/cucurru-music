@@ -1,24 +1,28 @@
-# Cucurru Music
+# Hadley Rentz — Music Therapy & Live Music
 
-Static website for Cucurru Music (San Diego), hosted on GitHub Pages.
+Personal website for Hadley Rentz, a bilingual, board-certified music therapist and musician in San Diego. Hosted on GitHub Pages.
 
 ## Pages
 
-| Page     | File                          |
-| -------- | ----------------------------- |
-| Home     | `index.html`                  |
-| About    | `about/index.html`            |
-| Services | `services-content/index.html` |
-| Contact  | `contact/index.html`          |
+| Page  | File               | Notes                                                                 |
+| ----- | ------------------ | --------------------------------------------------------------------- |
+| Home  | `index.html`       | Hero, La Opinión feature, Services (`#services`), repertoire, how it works, Contact (`#contact`) |
+| About | `about/index.html` | Story, values, testimonials, contact form                             |
 
-Shared styles are in `assets/css/site.css`, behaviour (mobile menu, accordion, forms) in `assets/js/site.js`, and images in `assets/img/`.
+`services-content/` and `contact/` redirect to `#services` and `#contact` on the home page, so old links keep working.
 
-## Contact forms
+Styles are in `assets/css/style.css`, behaviour (mobile menu, contact form) in `assets/js/main.js`, and photos in `assets/img/`.
 
-GitHub Pages can't receive form submissions. By default, submitting a form opens the visitor's email app with the message pre-filled and addressed to `CONTACT_EMAIL` in `assets/js/site.js`.
+## Reference copy of the original site
 
-To receive submissions directly instead, create a form with a service such as [Formspree](https://formspree.io), then paste its endpoint URL into `FORM_ENDPOINT` at the top of `assets/js/site.js`.
+`original/` holds a copy of the earlier Squarespace site (Cucurru Music) for reference. It is published at `/original/` but not linked from the new site.
+
+## Contact form
+
+GitHub Pages can't receive form submissions. By default, "Send message" opens the visitor's email app with the message pre-filled and addressed to `CONTACT_EMAIL` in `assets/js/main.js`.
+
+To receive submissions directly instead, create a form with a service such as [Formspree](https://formspree.io), then paste its endpoint URL into `FORM_ENDPOINT` at the top of `assets/js/main.js`.
 
 ## Editing
 
-Edit the HTML files directly and push to `main`; GitHub Pages republishes automatically within a minute or two. The header and footer are repeated in each page, so change them in all four files.
+Edit the HTML directly and push to `main`; GitHub Pages republishes within a minute or two. The header, footer and contact form appear on both pages, so change them in both files.
